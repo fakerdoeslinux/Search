@@ -13,3 +13,7 @@ __pycache__/
 *.provisionprofile
 *.p12
 *.mobileprovision
+flatpak-repo/
+linux/.flatpak-builder/
+linux/search-browser
+linux/src/*.o

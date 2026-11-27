@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.fakerdoeslinux.SearchLinux</id>
+  <name>Search Linux</name>
+  <summary>A private, ad-blocking web browser</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer_name>fakerdoeslinux</developer_name>
+  <description>
+    <p>
+      Search Linux is a native GTK port of the Search browser. It keeps the
+      original's focus on speed and privacy, with a built-in tracker shield,
+      reading mode, hidden-element picker, split view, and local history,
+      bookmarks, and password storage.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Tabbed browsing with pinning and session restore</li>
+      <li>Address bar that searches with your chosen engine</li>
+      <li>Tracker and ad blocking via WebKit content filters</li>
+      <li>Reading mode and "hide this element" picker</li>
+      <li>Split view, find-in-page, and float-video pop-out</li>
+      <li>History, bookmarks, and passwords stored locally</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.fakerdoeslinux.SearchLinux.desktop</launchable>
+  <url type="homepage">https://github.com/fakerdoeslinux/Search</url>
+  <url type="bugtracker">https://github.com/fakerdoeslinux/Search/issues</url>
+  <provides>
+    <binary>search-browser</binary>
+  </provides>
+  <releases>
+    <release version="1.0.0" date="2026-11-27">
+      <description><p>First Linux release: GTK/WebKitGTK port with AppImage and Flatpak builds.</p></description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

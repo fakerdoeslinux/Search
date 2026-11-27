@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Search Linux
+GenericName=Web Browser
+Comment=A private, ad-blocking web browser with reading mode and split view
+Exec=search-browser %U
+TryExec=search-browser
+Icon=io.github.fakerdoeslinux.SearchLinux
+Terminal=false
+Categories=Network;WebBrowser;
+MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;
+StartupNotify=true
+Keywords=web;browser;privacy;search;
