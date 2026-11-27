@@ -16,6 +16,11 @@ this fork is renamed "Search Linux" and uses its own app ID.
 - Find-in-page, history, bookmarks, and password storage (libsecret)
 - Light, dark, and system themes; tabs on left or top
 
+## Releases
+
+- Source fork: https://github.com/fakerdoeslinux/Search (branch `linux-port`)
+- AppImage and Flatpak bundles: https://github.com/fakerdoeslinux/Search/releases
+
 ## Build
 
 Dependencies (Debian/Ubuntu):
